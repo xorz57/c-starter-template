@@ -1,9 +1,9 @@
 cmake_minimum_required(VERSION 3.28)
 
 project(
-  c_cmake_template
+  c_starter_template
   VERSION 0.1.0
-  DESCRIPTION "C CMake Template"
+  DESCRIPTION "C Starter Template"
   LANGUAGES C)
 
 set(CMAKE_C_STANDARD 11)
